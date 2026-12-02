@@ -1,0 +1,39 @@
+{
+  "addresses": {
+    "callbackProxy": "0x476F44b11F5C942c58f4c8E3d0300E5710743585",
+    "guardian": "0x541ef33c4803eee9694a2b9e282eafbf807bca2e",
+    "priceFeed": "0xc5897331dff244a80671e4b9aee44c4679cb85f1",
+    "riskyToken": "0x08df6f51b66faa4a7cbb165623fbef64da1cc62d",
+    "stableToken": "0x99cd8a5792fab098ca7e2b9aa8ca8e599bedf230",
+    "vault": "0x5834798f61f909a0c396ce805edfafbd00f66c29"
+  },
+  "chainIds": {
+    "baseSepolia": 84532,
+    "lasna": 5318007
+  },
+  "txHashes": {
+    "approveRisky": "0xd1afd22bab1a64cd209fb24218ae08c89430e79e1971aa6293e25d1a58962714",
+    "approveStable": "0xa6a1048e871d72cde1d4303d08493095ab35bb7a00c113366517887751f9a5d0",
+    "deployGuardian": "0x4b8073ea4e54870cfdec59dbef793bb0cee0f650ddf0f7e6319f9114da852965",
+    "deployPriceFeed": "0x03c12f39bd714bcff02f10b8149fb92db97f60b27fd583893a8091bf23a0689b",
+    "deployRiskyToken": "0x58f5cb5977de51392aa61142c079ffe80ee701c4897130bdf5694945b842d5a8",
+    "deployStableToken": "0x343466f440e6cea91c805b7b3612724b23fe22112ee930a70516d42c53290284",
+    "deployVault": "0x75c739ab710f8d7522b0dbb425448cbe52611e59adc814764cf2e640aa0fa432",
+    "depositRisky": "0xf98320ac8ae15b4eb7605cc77d45b8ed356c0bd878c215a17a8ce56ee81998df",
+    "fundStable": "0xc6c3e122046994e2898e9b30ff0b3526fa4aa74ff0dd62062d60b2f2ce946cd0",
+    "mintRisky": "0x1b2a709d9035ebb6148f3fcc1f16881664195834b7d2d88b1c1d41726f38127f",
+    "mintStable": "0xe6dcb498be3137a22b395d8a24b3a82200d11d9d21d6105a577ee7cd2b1d3ff6",
+    "setGuardianRecipient": "0x81c697409651fea2072df5ee273ac204f8447efd40cff42edfdd3d9f582c4be5",
+    "setGuardianStopPrice": "0xd364c9ace2b32a09c6e5639e6f8ca6c363982828b569ebe753910e178183f762",
+    "setInitialPrice": "0xe39c60a4abdd327720f541f9be1c093b9edabeb34e047d0eb459a112f0e62fd6"
+  },
+  "loop": {
+    "originTxHash": "0x87c796a5d31513407ada837e6200ba07f5d70ecfc426499ffb204712dba652b3",
+    "reactiveTxHash": "0xce33aa992be21114eb4d5f961294950aca4ced033b59881896b52073def962ad",
+    "reactiveBlock": 9763814,
+    "callbackTxHash": "0x317a27acbb8dac74b4877f7edd9d9bdf0024037084c61a8f9e9d6170d4b27f30",
+    "callbackBlock": 66405336,
+    "stopPrice": "100000000000000000000",
+    "triggerPrice": "99999999999999999999"
+  }
+}
